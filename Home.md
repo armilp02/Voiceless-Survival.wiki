@@ -14,5 +14,4 @@ This mod introduces an immersive mechanic where mobs can hear your voice and rea
    - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat)  
    - [Forge Config API Port](https://modrinth.com/plugin/forge-config-api-port) *(Fabric only)*  
 3. Place **Voiceless Survival** into the `mods/` folder (both client and server).  
-4. Configure the mod in `config/ezvcsurvival/` if needed.  
-5. Restart the game or server to apply changes.  
+4. Restart the game or server to apply changes.  
