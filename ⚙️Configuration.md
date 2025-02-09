@@ -10,7 +10,7 @@ This guide explains step by step how to set up these files so you can customize 
 ## Voice Settings (**voices.toml**)
 This file decides how mobs and animals react to your voice. If you talk loudly, mobs might detect you faster, but if you whisper, they may have a harder time hearing you.
 
-### How Mobs React to Your Voice
+### Mobs Settings
 You can change three main things:
 - **Speed**: How fast the mob moves when it reacts to your voice.
 - **Range**: How far away the mob can hear you.
@@ -86,7 +86,7 @@ wood_sounds=speed=1.0,range=1.0,block.wood.break,block.wood.hit,block.wood.place
 animal_hurts=entity.cow.hurt,entity.pig.hurt
 ```
 
-### How Mobs React to Sounds
+### Mobs Reactions
 You can control how different mobs react to specific sounds. If a zombie hears wood breaking, it might move towards the sound.
 
 - **Where to set this:** `mob_sound_reactions`
