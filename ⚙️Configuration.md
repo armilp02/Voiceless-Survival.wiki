@@ -114,8 +114,7 @@ smg=1.2,3.0
 rpg=1.8,10.0
 mg=1.5,4.0
 ```
-
-### What Does This Mean?
+What Does This Mean?
 - A **pistol** will increase a mob’s speed by **1.2x** and increase how far they hear the sound by **3.8x**.
 - A **sniper** will make mobs react even more, increasing their speed by **1.5x** and their hearing range by **8.0x**.
 - A **shotgun** will also have a strong effect, making mobs react **1.4x faster** and hear from **4.8x farther**.
