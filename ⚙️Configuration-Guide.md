@@ -1,5 +1,3 @@
-# Configuration Guide
-
 ## Introduction
 Voiceless Survival lets you change how mobs react to your voice and game sounds. You can control this with two files: **sounds.toml** and **voices.toml**. These files are in the **config/ezvcsurvival/** folder.
 
