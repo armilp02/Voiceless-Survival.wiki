@@ -29,7 +29,7 @@ minecraft:skeleton=speed=1.2,range=15,threshold=-35.0
 - A **higher threshold** (e.g., `-10`) makes it **harder** for mobs to hear you.
 - A **lower threshold** (e.g., `-120`) makes mobs **hear you more easily**.
 
-### How Animals React to Your Voice
+### Animal Settings
 Animals usually **run away** when they hear you.
 
 - **Where to set this:** `animal_voice_configs`
