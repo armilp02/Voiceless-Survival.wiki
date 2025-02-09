@@ -7,7 +7,7 @@ This guide explains step by step how to set up these files so you can customize 
 
 ---
 
-## Voice Settings (**voices.toml**)
+## 🎙️Voice Settings (**voices.toml**)
 This file decides how mobs and animals react to your voice. If you talk loudly, mobs might detect you faster, but if you whisper, they may have a harder time hearing you.
 
 ### Mobs Settings
@@ -71,7 +71,7 @@ sneaking_range_multiplier=0.5
 
 ---
 
-## Sound Settings (**sounds.toml**)
+## 🔊Sound Settings (**sounds.toml**)
 This file controls how mobs react to different game sounds, like breaking blocks or firing a gun.
 
 ### Sound Groups
