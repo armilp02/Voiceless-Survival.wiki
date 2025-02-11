@@ -23,7 +23,7 @@ minecraft:zombie=speed=1.5,range=20,threshold=-40.0
 minecraft:skeleton=speed=1.2,range=15,threshold=-35.0
 ```
 
-#### **What is the Threshold?**
+**What is the Threshold?**
 - A **higher threshold** (e.g., `-10`) makes it **harder** for mobs to hear you.
 - A **lower threshold** (e.g., `-120`) makes mobs **hear you more easily**.
 
