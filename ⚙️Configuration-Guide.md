@@ -75,7 +75,7 @@ groups = ["wood_sounds=speed=1.0,range=1.0,block.wood.break,block.wood.hit,block
 "example_sounds=modid:sound1,modid:sound2,modid:sound3,...",
 "example2_sounds=speed=1.5,range=4.0,modid:sound1,modid:sound2,modid:sound3,..."]
 ```
-> For other weapon mods in sound groups, you can also configure their settings.
+> For other gun mods (such as Vic Point Blank) in sound groups, you can also configure their settings. (You can preview these sounds using the /playsound command.)
 
 ### Mobs Reactions  
 Define how mobs react to the sounds from the groups.  
