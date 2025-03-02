@@ -32,6 +32,16 @@ animal_configs = ["minecraft:cow=speed=1.5,range=15,threshold=-45.0",
 "modid:example=speed=2.0,range=20,threshold=-80.0"]
 ```
 
+### Armor Settings
+Define multipliers for mob detection range and speed when a player wears specific armor items.
+
+**Location:** `armor_effects`  
+**Format:**  
+```ini
+effects = ["minecraft:diamond_helmet=1.0,0.5", 
+"minecraft:diamond_chestplate=1.0,0.7"]
+```
+
 ### Whisper Settings  
 When you whisper, mobs have a harder time detecting you.  
 **Location:** `whisper_configs`  
@@ -77,7 +87,7 @@ groups = ["wood_sounds=speed=1.0,range=1.0,block.wood.break,block.wood.hit,block
 ```
 > For other gun mods in sound groups, you can also configure their settings. (You can preview these sounds using the /playsound command.)
 
-> No adjustment needed for Vic's Point Blank Mod (If you want a speed/range multiplier you need to do the config)
+> No adjustment needed for Vic's Point Blank Mod
 
 ### Mobs Reactions  
 Define how mobs react to the sounds from the groups.  
@@ -90,7 +100,7 @@ reactions = ["minecraft:zombie=speed=1.5,range=20,groups=wood_sounds,example_sou
 ```
 > Ensure you include the appropriate sound groups for each mob.
 
-### Weapon Sound Effects  
+### Guns Sound Effects  
 Some weapons trigger different mob reactions. This setting works only on Minecraft 1.18.2, 1.19.2, and 1.20.1 if you have the [TACZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) mod installed. Without TACZ, these settings have no effect.
 
 **Location:** `gun_type_modifiers`  
