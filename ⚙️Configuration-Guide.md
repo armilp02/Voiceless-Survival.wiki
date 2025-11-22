@@ -118,22 +118,3 @@ modifiers = ["pistol=1.2,3.8",
 ```
 > Here you just can edit the speed (first value) and the range (second value). Do not add more things.
 </details> </details>
-
-
-<details> <summary>🚀 Documentation for versions 2.x.x or above (WIP)</summary>
-
-## Introduction  
-Voiceless Survival **2.0.0** gives you full control over how mobs react to **your voice** and **in-game sounds** in a more **flexible** and **customizable** way than before.
-
-The system now uses a combination of **JSON** and **TOML** configuration files to define how entities react:
-
-- **entities_voices.json** → Controls how each mob or animal reacts to your **voice** (detection range, reaction speed, threshold).
-- **generalsounds.json** → Defines mob reactions to **general in-game sounds** like footsteps, block breaking, or ambient noises.
-- **gunfire.json** → Customizes mob reactions to **gunfire sounds** from TACZ Mod.
-- **voices.toml** → **Global** voice detection settings (whisper, sneaking, storms, armor, debug).
-- **sounds.toml** → **Global modifiers** that apply on top of groups (weather, TACZ, silenced weapons).
-
-All these files are located in the following directory:  
-**`config/ezvcsurvival/`**
-
-</details>
